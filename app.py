@@ -29,7 +29,7 @@ if prompt := st.chat_input("Apna sawal yahan likhein..."):
                     messages.append({"role": m["role"], "content": m["content"]})
                 
                 response = client.chat.completions.create(
-                    model="llama-3.3-70b-versatile",
+                    model="llama3-8b-8192",
                     messages=messages
                 )
                 answer = response.choices[0].message.content
